@@ -1,6 +1,6 @@
 {
- "alerts": 14,
- "calls": 641,
+ "alerts": 15,
+ "calls": 809,
  "date": "2026-12-01",
  "fired": [
   "NSE:HDFCBANK26DEC890PE|15m|2026-11-30 09:15:00",
@@ -128,10 +128,11 @@
   "NSE:NIFTY26D0126050CE|15m|2026-12-01 10:00:00",
   "NSE:NIFTY26D0126100CE|15m|2026-12-01 10:00:00",
   "NSE:BANKNIFTY26DEC64500PE|1h|2026-12-01 09:15:00",
-  "NSE:HDFCBANK26DEC900CE|15m|2026-12-01 10:00:00"
+  "NSE:HDFCBANK26DEC900CE|15m|2026-12-01 10:00:00",
+  "NSE:HDFCBANK26DEC890CE|15m|2026-12-01 10:15:00"
  ],
  "limit_alert": true,
- "scans": 3,
+ "scans": 4,
  "status_sent": true,
  "token_alert": false
 }

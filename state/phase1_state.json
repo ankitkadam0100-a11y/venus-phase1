@@ -1,6 +1,6 @@
 {
  "alerts": 50,
- "calls": 3172,
+ "calls": 3338,
  "date": "2026-12-01",
  "fired": [
   "NSE:HDFCBANK26DEC890PE|15m|2026-11-30 09:15:00",
@@ -167,7 +167,7 @@
   "NSE:BHARTIARTL26DEC2060PE|30m|2026-12-01 13:15:00"
  ],
  "limit_alert": true,
- "scans": 18,
+ "scans": 19,
  "status_sent": true,
  "token_alert": false
 }

@@ -1,6 +1,6 @@
 {
  "alerts": 91,
- "calls": 3308,
+ "calls": 3474,
  "date": "2026-12-04",
  "fired": [
   "NSE:AXISBANK26DEC1370PE|15m|2026-12-01 09:30:00",
@@ -232,7 +232,7 @@
   "BSE:SENSEX26D1083600PE|30m|2026-12-04 13:45:00"
  ],
  "limit_alert": false,
- "scans": 20,
+ "scans": 21,
  "status_sent": true,
  "token_alert": false
 }

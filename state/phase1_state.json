@@ -1,6 +1,6 @@
 {
- "alerts": 91,
- "calls": 3641,
+ "alerts": 92,
+ "calls": 3807,
  "date": "2026-12-04",
  "fired": [
   "NSE:AXISBANK26DEC1370PE|15m|2026-12-01 09:30:00",
@@ -229,10 +229,11 @@
   "NSE:NIFTY26D0825750PE|30m|2026-12-04 13:45:00",
   "BSE:SENSEX26D1083500PE|30m|2026-12-04 13:45:00",
   "BSE:SENSEX26D1083700PE|30m|2026-12-04 13:45:00",
-  "BSE:SENSEX26D1083600PE|30m|2026-12-04 13:45:00"
+  "BSE:SENSEX26D1083600PE|30m|2026-12-04 13:45:00",
+  "NSE:RELIANCE26DEC1300PE|15m|2026-12-04 14:45:00"
  ],
  "limit_alert": false,
- "scans": 22,
+ "scans": 23,
  "status_sent": true,
  "token_alert": false
 }

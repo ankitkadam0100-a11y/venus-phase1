@@ -1,6 +1,6 @@
 {
  "alerts": 48,
- "calls": 3279,
+ "calls": 3438,
  "date": "2026-12-08",
  "fired": [
   "NSE:NIFTY26D0825800PE|30m|2026-12-07 09:15:00",
@@ -121,7 +121,7 @@
   "NSE:AXISBANK26DEC1480CE|30m|2026-12-08 14:15:00"
  ],
  "limit_alert": false,
- "scans": 20,
+ "scans": 21,
  "status_sent": true,
  "token_alert": false
 }

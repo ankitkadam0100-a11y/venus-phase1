@@ -1,6 +1,6 @@
 {
  "alerts": 31,
- "calls": 986,
+ "calls": 1151,
  "date": "2026-12-08",
  "fired": [
   "NSE:NIFTY26D0825800PE|30m|2026-12-07 09:15:00",
@@ -104,7 +104,7 @@
   "NSE:BHARTIARTL26DEC1980PE|30m|2026-12-08 10:45:00"
  ],
  "limit_alert": false,
- "scans": 6,
+ "scans": 7,
  "status_sent": true,
  "token_alert": false
 }

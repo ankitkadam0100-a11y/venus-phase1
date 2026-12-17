@@ -1,6 +1,6 @@
 {
  "alerts": 12,
- "calls": 622,
+ "calls": 777,
  "date": "2026-12-17",
  "fired": [
   "NSE:HDFCBANK26DEC830CE|15m|2026-12-17 09:15:00",
@@ -17,7 +17,7 @@
   "NSE:AXISBANK26DEC1420CE|1h|2026-12-17 09:15:00"
  ],
  "limit_alert": false,
- "scans": 4,
+ "scans": 5,
  "status_sent": true,
  "token_alert": false
 }

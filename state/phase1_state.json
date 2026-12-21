@@ -1,6 +1,6 @@
 {
- "alerts": 41,
- "calls": 1798,
+ "alerts": 43,
+ "calls": 1948,
  "date": "2026-12-21",
  "fired": [
   "NSE:ITC26DEC302.5PE|30m|2026-12-18 09:15:00",
@@ -144,10 +144,12 @@
   "NSE:TCS26DEC2580PE|15m|2026-12-21 11:15:00",
   "NSE:TCS26DEC2600PE|15m|2026-12-21 11:30:00",
   "NSE:BHARTIARTL26DEC2020PE|15m|2026-12-21 11:30:00",
-  "NSE:INFY26DEC1094PE|30m|2026-12-21 11:45:00"
+  "NSE:INFY26DEC1094PE|30m|2026-12-21 11:45:00",
+  "NSE:SBIN26DEC1110CE|15m|2026-12-21 12:15:00",
+  "NSE:SBIN26DEC1120CE|15m|2026-12-21 12:15:00"
  ],
  "limit_alert": false,
- "scans": 12,
+ "scans": 13,
  "status_sent": true,
  "token_alert": false
 }

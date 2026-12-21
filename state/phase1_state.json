@@ -1,6 +1,6 @@
 {
  "alerts": 40,
- "calls": 1498,
+ "calls": 1649,
  "date": "2026-12-21",
  "fired": [
   "NSE:ITC26DEC302.5PE|30m|2026-12-18 09:15:00",
@@ -146,7 +146,7 @@
   "NSE:BHARTIARTL26DEC2020PE|15m|2026-12-21 11:30:00"
  ],
  "limit_alert": false,
- "scans": 10,
+ "scans": 11,
  "status_sent": true,
  "token_alert": false
 }

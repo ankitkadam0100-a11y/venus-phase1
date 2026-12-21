@@ -1,6 +1,6 @@
 {
  "alerts": 27,
- "calls": 454,
+ "calls": 603,
  "date": "2026-12-21",
  "fired": [
   "NSE:ITC26DEC302.5PE|30m|2026-12-18 09:15:00",
@@ -132,7 +132,7 @@
   "NSE:TCS26DEC2500PE|15m|2026-12-21 09:45:00"
  ],
  "limit_alert": false,
- "scans": 3,
+ "scans": 4,
  "status_sent": true,
  "token_alert": false
 }

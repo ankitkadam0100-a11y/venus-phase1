@@ -1,6 +1,6 @@
 {
- "alerts": 16,
- "calls": 1137,
+ "alerts": 17,
+ "calls": 1277,
  "date": "2026-12-22",
  "fired": [
   "NSE:NIFTY26D2225600CE|15m|2026-12-21 09:15:00",
@@ -72,10 +72,11 @@
   "NSE:INFY26DEC1114CE|15m|2026-12-22 10:30:00",
   "NSE:INFY26DEC1120CE|15m|2026-12-22 10:30:00",
   "NSE:TCS26DEC2500PE|30m|2026-12-22 10:15:00",
-  "NSE:INFY26DEC1100CE|15m|2026-12-22 10:45:00"
+  "NSE:INFY26DEC1100CE|15m|2026-12-22 10:45:00",
+  "NSE:TCS26DEC2580PE|15m|2026-12-22 11:15:00"
  ],
  "limit_alert": false,
- "scans": 8,
+ "scans": 9,
  "status_sent": true,
  "token_alert": false
 }

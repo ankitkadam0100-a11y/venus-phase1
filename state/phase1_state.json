@@ -1,6 +1,6 @@
 {
  "alerts": 19,
- "calls": 1688,
+ "calls": 1823,
  "date": "2026-12-22",
  "fired": [
   "NSE:NIFTY26D2225600CE|15m|2026-12-21 09:15:00",
@@ -78,7 +78,7 @@
   "NSE:TCS26DEC2480PE|1h|2026-12-22 11:15:00"
  ],
  "limit_alert": false,
- "scans": 12,
+ "scans": 13,
  "status_sent": true,
  "token_alert": false
 }

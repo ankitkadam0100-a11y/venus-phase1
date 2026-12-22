@@ -1,6 +1,6 @@
 {
  "alerts": 12,
- "calls": 579,
+ "calls": 719,
  "date": "2026-12-22",
  "fired": [
   "NSE:NIFTY26D2225600CE|15m|2026-12-21 09:15:00",
@@ -71,7 +71,7 @@
   "NSE:HDFCBANK26DEC870CE|1h|2026-12-22 09:15:00"
  ],
  "limit_alert": false,
- "scans": 4,
+ "scans": 5,
  "status_sent": true,
  "token_alert": false
 }

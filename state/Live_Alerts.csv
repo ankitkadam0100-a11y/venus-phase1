@@ -840,3 +840,4 @@ Timestamp,Symbol,LTP,Spread,Volume,Setup,Underlying_Aligned
 2026-12-22 11:15:00,NSE:TCS26DEC2480PE,16.35,0.25,531675,Bearish HA Signal (Trigger: 1h),NO
 2026-12-22 12:15:00,NSE:ITC26DEC295CE,5.7,0.1,621000,Bearish HA Signal (Trigger: 30m),NO
 2026-12-22 14:30:00,NSE:TCS26DEC2560PE,56.8,0.5,340650,Bearish HA Signal (Trigger: 15m),NO
+2026-12-22 14:45:00,NSE:TCS26DEC2520PE,27.9,0.4,823500,Bearish HA Signal (Trigger: 30m),NO

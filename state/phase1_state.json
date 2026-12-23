@@ -1,6 +1,6 @@
 {
- "alerts": 67,
- "calls": 3024,
+ "alerts": 68,
+ "calls": 3158,
  "date": "2026-12-23",
  "fired": [
   "NSE:NIFTY26D2225600CE|15m|2026-12-21 09:15:00",
@@ -150,10 +150,11 @@
   "NSE:SBIN26DEC1090PE|30m|2026-12-23 14:15:00",
   "NSE:AXISBANK26DEC1410PE|30m|2026-12-23 14:15:00",
   "NSE:ITC26DEC310PE|30m|2026-12-23 14:15:00",
-  "NSE:BHARTIARTL26DEC1980PE|15m|2026-12-23 14:30:00"
+  "NSE:BHARTIARTL26DEC1980PE|15m|2026-12-23 14:30:00",
+  "NSE:ITC26DEC307.5PE|30m|2026-12-23 14:15:00"
  ],
  "limit_alert": false,
- "scans": 22,
+ "scans": 23,
  "status_sent": true,
  "token_alert": false
 }

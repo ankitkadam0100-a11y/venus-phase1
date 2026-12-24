@@ -1,6 +1,6 @@
 {
  "alerts": 30,
- "calls": 1312,
+ "calls": 1439,
  "date": "2026-12-24",
  "fired": [
   "NSE:NIFTY26D2225600CE|15m|2026-12-21 09:15:00",
@@ -194,7 +194,7 @@
   "NSE:ICICIBANK26DEC1650PE|30m|2026-12-24 11:15:00"
  ],
  "limit_alert": false,
- "scans": 10,
+ "scans": 11,
  "status_sent": true,
  "token_alert": false
 }

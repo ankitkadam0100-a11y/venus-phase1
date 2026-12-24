@@ -1,6 +1,6 @@
 {
  "alerts": 44,
- "calls": 2814,
+ "calls": 2931,
  "date": "2026-12-24",
  "fired": [
   "NSE:NIFTY26D2225600CE|15m|2026-12-21 09:15:00",
@@ -208,7 +208,7 @@
   "NSE:RELIANCE26DEC1230PE|15m|2026-12-24 14:30:00"
  ],
  "limit_alert": false,
- "scans": 22,
+ "scans": 23,
  "status_sent": true,
  "token_alert": false
 }

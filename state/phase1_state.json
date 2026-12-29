@@ -1,6 +1,6 @@
 {
  "alerts": 32,
- "calls": 799,
+ "calls": 877,
  "date": "2026-12-29",
  "fired": [
   "NSE:NIFTY26DEC25300PE|1h|2026-12-28 15:15:00",
@@ -37,7 +37,7 @@
   "NSE:SBIN26DEC1070CE|15m|2026-12-29 11:15:00"
  ],
  "limit_alert": false,
- "scans": 9,
+ "scans": 10,
  "status_sent": true,
  "token_alert": false
 }

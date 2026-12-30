@@ -1,6 +1,6 @@
 {
- "alerts": 72,
- "calls": 1170,
+ "alerts": 73,
+ "calls": 1335,
  "date": "2026-12-30",
  "fired": [
   "NSE:NIFTY26DEC25300PE|1h|2026-12-28 15:15:00",
@@ -116,10 +116,11 @@
   "BSE:SENSEX26DEC82700CE|15m|2026-12-30 11:15:00",
   "BSE:SENSEX26DEC82800CE|15m|2026-12-30 11:15:00",
   "BSE:SENSEX26DEC82900CE|15m|2026-12-30 11:15:00",
-  "BSE:SENSEX26DEC83000CE|15m|2026-12-30 11:15:00"
+  "BSE:SENSEX26DEC83000CE|15m|2026-12-30 11:15:00",
+  "NSE:BHARTIARTL27JAN2000PE|30m|2026-12-30 11:15:00"
  ],
  "limit_alert": false,
- "scans": 7,
+ "scans": 8,
  "status_sent": true,
  "token_alert": false
 }

@@ -1,6 +1,6 @@
 {
- "alerts": 17,
- "calls": 2106,
+ "alerts": 18,
+ "calls": 2267,
  "date": "2026-12-31",
  "fired": [
   "NSE:NIFTY26DEC25300PE|1h|2026-12-28 15:15:00",
@@ -217,10 +217,11 @@
   "NSE:AXISBANK27JAN1420CE|30m|2026-12-31 11:15:00",
   "NSE:ICICIBANK27JAN1670CE|1h|2026-12-31 11:15:00",
   "NSE:ICICIBANK27JAN1660CE|1h|2026-12-31 11:15:00",
-  "NSE:INFY27JAN1060PE|1h|2026-12-31 11:15:00"
+  "NSE:INFY27JAN1060PE|1h|2026-12-31 11:15:00",
+  "NSE:INFY27JAN1040CE|15m|2026-12-31 12:30:00"
  ],
  "limit_alert": false,
- "scans": 13,
+ "scans": 14,
  "status_sent": true,
  "token_alert": false
 }

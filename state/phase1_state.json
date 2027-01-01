@@ -1,6 +1,6 @@
 {
- "alerts": 74,
- "calls": 2133,
+ "alerts": 75,
+ "calls": 2298,
  "date": "2027-01-01",
  "fired": [
   "NSE:RELIANCE26DEC1220CE|15m|2026-12-29 09:15:00",
@@ -328,10 +328,11 @@
   "NSE:NIFTY2710525250PE|30m|2027-01-01 12:15:00",
   "NSE:BANKNIFTY27JAN63000PE|30m|2027-01-01 12:15:00",
   "BSE:SENSEX2710782100PE|30m|2027-01-01 12:15:00",
-  "BSE:SENSEX2710782200PE|30m|2027-01-01 12:15:00"
+  "BSE:SENSEX2710782200PE|30m|2027-01-01 12:15:00",
+  "NSE:ITC27JAN297.5PE|30m|2027-01-01 12:15:00"
  ],
  "limit_alert": false,
- "scans": 13,
+ "scans": 14,
  "status_sent": true,
  "token_alert": false
 }

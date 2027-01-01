@@ -1,6 +1,6 @@
 {
  "alerts": 68,
- "calls": 1805,
+ "calls": 1968,
  "date": "2027-01-01",
  "fired": [
   "NSE:RELIANCE26DEC1220CE|15m|2026-12-29 09:15:00",
@@ -325,7 +325,7 @@
   "NSE:BHARTIARTL27JAN1940PE|1h|2027-01-01 11:15:00"
  ],
  "limit_alert": false,
- "scans": 11,
+ "scans": 12,
  "status_sent": true,
  "token_alert": false
 }

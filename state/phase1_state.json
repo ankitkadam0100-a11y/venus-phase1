@@ -1,6 +1,6 @@
 {
  "alerts": 54,
- "calls": 1474,
+ "calls": 1635,
  "date": "2027-01-01",
  "fired": [
   "NSE:RELIANCE26DEC1220CE|15m|2026-12-29 09:15:00",
@@ -311,7 +311,7 @@
   "NSE:INFY27JAN1020CE|30m|2027-01-01 11:15:00"
  ],
  "limit_alert": false,
- "scans": 9,
+ "scans": 10,
  "status_sent": true,
  "token_alert": false
 }
